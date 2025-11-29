@@ -1,0 +1,5 @@
+{
+  "name": "RADAR Intelligence Engine",
+  "description": "A strategic decision-making platform implementing the R.A.D.A.R. framework (Retrieve, Analyze, Document, Advise, Report) to engineer intelligence and produce decision-ready deliverables.",
+  "requestFramePermissions": []
+}
