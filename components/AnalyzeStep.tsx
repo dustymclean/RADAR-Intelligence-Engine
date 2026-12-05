@@ -1,7 +1,7 @@
 import React from 'react';
 import { ProjectState } from '../types';
 import { IconSparkles } from './Icons';
-import { analyzeSources } from '../services/geminiService';
+import { analyzeSources } from '../services/ollamaService';
 
 interface AnalyzeStepProps {
   state: ProjectState;

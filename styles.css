@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme {
+  --color-radar-900: #0f172a;
+  --color-radar-800: #1e293b;
+  --color-radar-700: #334155;
+  --color-radar-accent: #3b82f6;
+  --color-radar-success: #10b981;
+  --color-radar-warning: #f59e0b;
+}
+body { font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; }

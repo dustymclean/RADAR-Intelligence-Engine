@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { ProjectState } from '../types';
-import { generateExecutiveSummary } from '../services/geminiService';
+import { generateExecutiveSummary } from '../services/ollamaService';
 import { IconSparkles } from './Icons';
 
 interface ReportStepProps {

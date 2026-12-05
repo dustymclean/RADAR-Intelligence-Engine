@@ -58,7 +58,7 @@ const App: React.FC = () => {
             <span className="font-bold tracking-tight text-xl">RADAR <span className="text-gray-500 font-normal">Intelligence Engine</span></span>
           </div>
           <div className="text-xs text-gray-500 font-mono">
-            {projectState.sources.length} SOURCES • {projectState.recommendations.length > 0 ? 'DECISION READY' : 'IN PROGRESS'}
+            {projectState.sources.length} SOURCES • {projectState.recommendations.length > 0 ? 'DRAFT OPTIONS READY' : 'IN PROGRESS'}
           </div>
         </div>
       </header>
@@ -105,6 +105,7 @@ const App: React.FC = () => {
       {/* Main Content Area */}
       <main className="flex-1 max-w-5xl mx-auto px-4 py-8 w-full">
         <div className="transition-all duration-300 ease-in-out">
+             <p className="mb-4 text-sm text-gray-400">Local Ollama • AI and manual drafts require human verification. No external AI service.</p>
              {renderStep()}
         </div>
       </main>

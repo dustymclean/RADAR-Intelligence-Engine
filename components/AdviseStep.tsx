@@ -1,7 +1,7 @@
 import React from 'react';
 import { ProjectState, RecommendationOption } from '../types';
 import { IconSparkles, IconCheck } from './Icons';
-import { generateRecommendations } from '../services/geminiService';
+import { generateRecommendations } from '../services/ollamaService';
 
 interface AdviseStepProps {
   state: ProjectState;
